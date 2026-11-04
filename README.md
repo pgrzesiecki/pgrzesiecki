@@ -42,8 +42,8 @@ whoami:
   <a href="https://nestjs.com/" target="_blank" rel="noopener noreferrer" title="NestJS"><img src="https://skillicons.dev/icons?i=nestjs" alt="NestJS" title="NestJS" width="48" height="48"></a>
   <a href="https://symfony.com/" target="_blank" rel="noopener noreferrer" title="Symfony"><img src="https://skillicons.dev/icons?i=symfony" alt="Symfony" title="Symfony" width="48" height="48"></a>
   <a href="https://laravel.com/" target="_blank" rel="noopener noreferrer" title="Laravel"><img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" title="Laravel" width="48" height="48"></a>
-  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer" title="FastAPI"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="48" height="48"></a>
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noopener noreferrer" title="Flask"><img src="https://skillicons.dev/icons?i=flask" alt="Flask" title="Flask" width="48" height="48"></a>
+  <a href="https://vuejs.org/" target="_blank" rel="noopener noreferrer" title="Vue.js"><img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" title="Vue.js" width="48" height="48"></a>
+  <a href="https://nuxt.com/" target="_blank" rel="noopener noreferrer" title="Nuxt"><img src="https://skillicons.dev/icons?i=nuxtjs" alt="Nuxt" title="Nuxt" width="48" height="48"></a>
   <a href="https://graphql.org/" target="_blank" rel="noopener noreferrer" title="GraphQL"><img src="https://skillicons.dev/icons?i=graphql" alt="GraphQL" title="GraphQL" width="48" height="48"></a>
   <br>
   <a href="https://www.postgresql.org/" target="_blank" rel="noopener noreferrer" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" width="48" height="48"></a>
