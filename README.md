@@ -66,7 +66,7 @@ whoami:
 
 ### ✍️ Latest writing
 
-- <a href="https://pgrzesiecki.hashnode.dev/" target="_blank" rel="noopener noreferrer" title="Read on Hashnode">The Digital Illusionist's Trap: Why Vibe Coding in Microservices Leads to Architectural Chaos — and How to Tame It</a> · *Nov 2026*
+- <a href="https://pgrzesiecki.hashnode.dev/don-t-ask-the-model-not-to-read-env-securing-your-daily-work-with-claude-code" target="_blank" rel="noopener noreferrer" title="Read on Hashnode">Don't Ask the Model Not to Read .env. Securing Your Daily Work with Claude Code</a> · *Nov 2026*
 - More on <a href="https://pgrzesiecki.hashnode.dev/" target="_blank" rel="noopener noreferrer" title="Blog on Hashnode">pgrzesiecki.hashnode.dev</a> →
 
 <br>
