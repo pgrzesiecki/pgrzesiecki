@@ -1,23 +1,23 @@
 <a href="https://signes.pl/" target="_blank" rel="noopener noreferrer" title="Signes – Backend Engineering by Paweł Grzesiecki">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e3a8a,100:06b6d4&text=Pawe%C5%82%20Grzesiecki&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Senior%20Backend%20Engineer%20%C2%B7%20High-traffic%20systems&descSize=18&descAlignY=60&animation=fadeIn" alt="Paweł Grzesiecki – Senior Backend Engineer · High-traffic systems" title="Paweł Grzesiecki – Senior Backend Engineer" width="100%">
+  <img src="assets/hero.svg" alt="Paweł Grzesiecki – Senior Backend Engineer · High-traffic systems" title="Paweł Grzesiecki – Senior Backend Engineer" width="100%">
 </a>
 
 <div align="center">
 
 <a href="https://signes.pl/" target="_blank" rel="noopener noreferrer" title="signes.pl">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=620&lines=Backend+that+scales+with+your+business.;15%2B+years+of+production+traffic.;PoC+first%2C+then+scale.;Simple+solutions+beat+clever+ones." alt="Backend that scales with your business. 15+ years of production traffic. PoC first, then scale." title="Backend that scales with your business">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=FF7A2F&center=true&vCenter=true&width=620&lines=Backend+that+scales+with+your+business.;15%2B+years+of+production+traffic.;PoC+first%2C+then+scale.;Simple+solutions+beat+clever+ones." alt="Backend that scales with your business. 15+ years of production traffic. PoC first, then scale." title="Backend that scales with your business">
 </a>
 
 <br>
 
-<a href="https://signes.pl/" target="_blank" rel="noopener noreferrer" title="signes.pl"><img src="https://img.shields.io/badge/signes.pl-0f172a?style=for-the-badge&logo=googlechrome&logoColor=06B6D4" alt="signes.pl" title="signes.pl"></a>
-<a href="https://www.linkedin.com/in/pgrzesiecki/" target="_blank" rel="noopener noreferrer" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" title="LinkedIn"></a>
-<a href="https://pgrzesiecki.hashnode.dev/" target="_blank" rel="noopener noreferrer" title="Blog on Hashnode"><img src="https://img.shields.io/badge/Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog on Hashnode" title="Blog on Hashnode"></a>
-<a href="https://signes.pl/#contact" target="_blank" rel="noopener noreferrer" title="Accepting new projects"><img src="https://img.shields.io/badge/200_OK-accepting_new_projects-22c55e?style=for-the-badge" alt="200 OK – accepting new projects" title="200 OK – accepting new projects"></a>
+<a href="https://signes.pl/" target="_blank" rel="noopener noreferrer" title="signes.pl"><img src="https://img.shields.io/badge/signes.pl-171826?style=for-the-badge&logo=googlechrome&logoColor=FF7A2F" alt="signes.pl" title="signes.pl"></a>
+<a href="https://www.linkedin.com/in/pgrzesiecki/" target="_blank" rel="noopener noreferrer" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-171826?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn" title="LinkedIn"></a>
+<a href="https://pgrzesiecki.hashnode.dev/" target="_blank" rel="noopener noreferrer" title="Blog on Hashnode"><img src="https://img.shields.io/badge/Blog-171826?style=for-the-badge&logo=hashnode&logoColor=E2499B" alt="Blog on Hashnode" title="Blog on Hashnode"></a>
+<a href="https://signes.pl/#contact" target="_blank" rel="noopener noreferrer" title="Accepting new projects"><img src="https://img.shields.io/badge/200_OK-accepting_new_projects-171826?style=for-the-badge&labelColor=22c55e" alt="200 OK – accepting new projects" title="200 OK – accepting new projects"></a>
 
 </div>
 
----
+### 🟠 WHOAMI
 
 ```yaml
 whoami:
@@ -29,7 +29,7 @@ whoami:
   ai:         "With AI or without it — depending on what your project needs."
 ```
 
-### 🛠️ Stack
+### 🟠 STACK
 
 <p align="center">
   <a href="https://go.dev/" target="_blank" rel="noopener noreferrer" title="Go"><img src="https://skillicons.dev/icons?i=go" alt="Go" title="Go" width="48" height="48"></a>
@@ -54,7 +54,7 @@ whoami:
   <a href="https://aws.amazon.com/" target="_blank" rel="noopener noreferrer" title="AWS"><img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" width="48" height="48"></a>
 </p>
 
-### ⚙️ How I work
+### 🟠 HOW I WORK
 
 <div align="center">
 
@@ -64,7 +64,7 @@ whoami:
 
 </div>
 
-### ✍️ Latest writing
+### 🟠 LATEST WRITING
 
 - <a href="https://pgrzesiecki.hashnode.dev/don-t-ask-the-model-not-to-read-env-securing-your-daily-work-with-claude-code" target="_blank" rel="noopener noreferrer" title="Read on Hashnode">Don't Ask the Model Not to Read .env. Securing Your Daily Work with Claude Code</a> · *Nov 2026*
 - More on <a href="https://pgrzesiecki.hashnode.dev/" target="_blank" rel="noopener noreferrer" title="Blog on Hashnode">pgrzesiecki.hashnode.dev</a> →
@@ -77,4 +77,3 @@ whoami:
 
 </div>
 
-<a href="https://signes.pl/" target="_blank" rel="noopener noreferrer" title="signes.pl"><img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:06b6d4,50:1e3a8a,100:0f172a&section=footer" alt="Decorative wave footer" title="signes.pl" width="100%"></a>
